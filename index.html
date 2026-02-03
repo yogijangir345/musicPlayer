@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player UI</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>Playlist</h2>
+        <div class="menu-item">
+            <img src="download (56).jpeg"> Haryanvi Hits
+        </div>
+        <div class="menu-item">
+            <img src="download (57).jpeg"> Punjabi Beats
+        </div>
+        <div class="menu-item">
+            <img src="download (58).jpeg"> Bollywood Classics
+        </div>
+        <div class="menu-item">
+            <img src="download (59).jpeg"> Evergreen Rock
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+
+        <!-- Header -->
+        <div class="header">
+            <input type="text" placeholder="Search..." class="search-bar">
+            <div class="profile"></div>
+        </div>
+
+        <!-- Main Song Section -->
+        <div class="main-song">
+            <img src="Neon Holographic Sphere Over Futuristic City.png">
+            <div>
+                <h2>Music</h2>
+                <button class="play-btn">PLAY</button>
+                <button class="follow-btn">FOLLOW</button>
+            </div>
+        </div>
+
+        <!-- Popular Songs -->
+        <h3 class="section-title">Popular Songs</h3>
+        <div class="song-row">
+            <div class="song-card"><img src="download (29).jpeg"><p>Agar Tum Saath Ho</p></div>
+            <div class="song-card"><img src="download (1).jpg"><p>Suno Na Sangmarmar</p></div>
+            <div class="song-card"><img src="download (2).jpg"><p>Dilbar</p></div>
+            <div class="song-card"><img src="download (3).jpg"><p>One Dream</p></div>
+            <div class="song-card"><img src="download (1).jpeg"><p>Kesariya</p></div>
+            <div class="song-card"><img src="download (20).jpeg"><p>Badli si hawa h</p></div>
+            <div class="song-card"><img src="download (22).jpeg"><p>Boyfriend</p></div>
+            <div class="song-card"><img src="download (14).jpeg"><p>For a Reason</p></div>
+            <div class="song-card"><img src="download (34).jpeg"><p>Saki Saki</p></div>
+            <div class="song-card"><img src="download (35).jpeg"><p>One Love</p></div>
+            <div class="song-card"><img src="download (36).jpeg"><p>Green Flag</p></div>
+            <div class="song-card"><img src="download (37).jpeg"><p>Naam Chale</p></div>
+            <div class="song-card"><img src="download (40).jpeg"><p>Deewana</p></div>
+            <div class="song-card"><img src="download (39).jpeg"><p>Got You</p></div>
+        </div>
+
+        <!-- Trending Hits -->
+        <h3 class="section-title">Trending Hits</h3>
+        <div class="song-row">
+            <div class="song-card"><img src="download (2).jpeg"><p>Saturday Saturday</p></div>
+            <div class="song-card"><img src="download (23).jpeg"><p>One question</p></div>
+            <div class="song-card"><img src="download (27).jpeg"><p>Azul</p></div>
+            <div class="song-card"><img src="download (24).jpeg"><p>Perfect</p></div>
+            <div class="song-card"><img src="download (25).jpeg"><p>Pal Pal Dil Ke Pas</p></div>
+            <div class="song-card"><img src="download (26).jpeg"><p>Sirra</p></div>
+            <div class="song-card"><img src="download (15).jpeg"><p>Admiring you</p></div>
+            <div class="song-card"><img src="download (16).jpeg"><p>Uyi Amma</p></div>
+            <div class="song-card"><img src="download (41).jpeg"><p>Mehrma</p></div>
+            <div class="song-card"><img src="download (42).jpeg"><p>Chammka Chalo</p></div>
+            <div class="song-card"><img src="download (44).jpeg"><p>Soni Soni</p></div>
+            <div class="song-card"><img src="download (45).jpeg"><p>Top Notch Gabru</p></div>
+            <div class="song-card"><img src="download (48).jpeg"><p>Tanhai</p></div>
+            <div class="song-card"><img src="download (47).jpeg"><p>Bang Bang</p></div>
+        </div>
+
+        <!-- Artists -->
+        <h3 class="section-title">Popular Artists</h3>
+        <div class="artist-row" style="display:flex;">
+            <img src="download (8).jpeg">
+            <img src="download (9).jpeg">
+            <img src="download (33).jpeg">
+            <img src="download (11).jpeg">
+            <img src="download (12).jpeg">
+            <img src="download (18).jpeg">
+            <img src="download (30).jpeg">
+            <img src="download (31).jpeg">
+            <img src="download (32).jpeg">
+        </div>
+
+    </div>
+
+    <!-- Bottom Music Player -->
+    <div class="music-controls">
+        <div class="controls">
+            <span onclick="prevSong()">⏮</span>
+            <span onclick="togglePlay()">⏯</span>
+            <span onclick="nextSong()">⏭</span>
+        </div>
+        <input type="range" id="seekBar" min="0" max="100" value="0">
+        <div class="controls">
+            <span>🔊</span>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h4>Company</h4>
+                <a href="#">About</a>
+                <a href="#">Jobs</a>
+                <a href="#">For the Record</a>
+            </div>
+            <div class="footer-column">
+                <h4>Communities</h4>
+                <a href="#">For Artists</a>
+                <a href="#">Developers</a>
+                <a href="#">Advertising</a>
+                <a href="#">Investors</a>
+                <a href="#">Vendors</a>
+            </div>
+            <div class="footer-column">
+                <h4>Useful Links</h4>
+                <a href="#">Support</a>
+                <a href="#">Free Mobile App</a>
+                <a href="#">Popular by Country</a>
+                <a href="#">Import your Music</a>
+            </div>
+            <div class="footer-column">
+                <h4>Plans</h4>
+                <a href="#">Premium Lite</a>
+                <a href="#">Premium Standard</a>
+                <a href="#">Premium Platinum</a>
+                <a href="#">Premium Student</a>
+                <a href="#">Free Plan</a>
+            </div>
+            <div class="footer-social">
+                <a href="#"><img src="download (51).jpeg" alt="Facebook"></a>
+                <a href="#"><img src="download (52).jpeg" alt="Instagram"></a>
+                <a href="#"><img src="download (53).png" alt="Twitter"></a>
+                <a href="#"><img src="download (55).png" alt="Youtube"></a>
+            </div>
+        </div>
+        <p class="copyright">© 2025 Your Music App</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
+
+
+
